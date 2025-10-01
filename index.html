@@ -1,0 +1,1271 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Abhishek Jangir - Mobile App Developer</title>
+    
+    <!-- Favicon - Matching your homepage logo -->
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+    <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.svg">
+    <link rel="manifest" href="site.webmanifest">
+    <meta name="theme-color" content="#667eea">
+    
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap"
+        rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+</head>
+
+<body>
+    <!-- Loading Screen -->
+    <div class="loading-screen">
+        <div class="loading-content">
+            <div class="loading-logo">
+                <div class="logo-text">AJ</div>
+                <div class="loading-bar">
+                    <div class="loading-progress"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Cursor -->
+    <div class="cursor"></div>
+    <div class="cursor-follower"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <!-- Logo Section -->
+            <div class="nav-brand">
+                <div class="brand-logo">
+                    <div class="logo-icon">
+                        <span class="logo-letters">AJ</span>
+                        <div class="logo-glow"></div>
+                    </div>
+                    <div class="brand-info">
+                        <div class="brand-name">Abhishek Jangir</div>
+                        <div class="brand-role">Mobile Developer</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Desktop Navigation -->
+            <div class="nav-center">
+                <ul class="nav-links">
+                    <li class="nav-item">
+                        <a href="#home" class="nav-link active" data-text="Home">
+                            <span class="link-text">Home</span>
+                            <span class="link-bg"></span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#about" class="nav-link" data-text="About">
+                            <span class="link-text">About</span>
+                            <span class="link-bg"></span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#experience" class="nav-link" data-text="Experience">
+                            <span class="link-text">Experience</span>
+                            <span class="link-bg"></span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#projects" class="nav-link" data-text="Projects">
+                            <span class="link-text">Projects</span>
+                            <span class="link-bg"></span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#skills" class="nav-link" data-text="Skills">
+                            <span class="link-text">Skills</span>
+                            <span class="link-bg"></span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#education" class="nav-link" data-text="Education">
+                            <span class="link-text">Education</span>
+                            <span class="link-bg"></span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#contact" class="nav-link" data-text="Contact">
+                            <span class="link-text">Contact</span>
+                            <span class="link-bg"></span>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+
+            <!-- Right Controls -->
+            <div class="nav-actions">
+                <!-- Theme Toggle -->
+                <button class="theme-btn" id="themeToggle" aria-label="Toggle theme">
+                    <div class="theme-icon sun-icon">
+                        <i class="fas fa-sun"></i>
+                    </div>
+                    <div class="theme-icon moon-icon">
+                        <i class="fas fa-moon"></i>
+                    </div>
+                    <div class="theme-slider"></div>
+                </button>
+
+                <!-- Mobile Menu Button -->
+                <button class="menu-btn" id="menuToggle" aria-label="Toggle menu">
+                    <span class="menu-line"></span>
+                    <span class="menu-line"></span>
+                    <span class="menu-line"></span>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div class="mobile-menu" id="mobileMenu">
+            <div class="mobile-menu-content">
+                <div class="mobile-header">
+                    <div class="mobile-brand">
+                        <div class="mobile-logo">AJ</div>
+                        <div class="mobile-info">
+                            <div class="mobile-name">Abhishek Jangir</div>
+                            <div class="mobile-role">Mobile Developer</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <nav class="mobile-nav">
+                    <a href="#home" class="mobile-link">
+                        <div class="mobile-link-icon">
+                            <i class="fas fa-home"></i>
+                        </div>
+                        <span class="mobile-link-text">Home</span>
+                        <div class="mobile-link-arrow">
+                            <i class="fas fa-chevron-right"></i>
+                        </div>
+                    </a>
+                    <a href="#about" class="mobile-link">
+                        <div class="mobile-link-icon">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <span class="mobile-link-text">About</span>
+                        <div class="mobile-link-arrow">
+                            <i class="fas fa-chevron-right"></i>
+                        </div>
+                    </a>
+                    <a href="#experience" class="mobile-link">
+                        <div class="mobile-link-icon">
+                            <i class="fas fa-briefcase"></i>
+                        </div>
+                        <span class="mobile-link-text">Experience</span>
+                        <div class="mobile-link-arrow">
+                            <i class="fas fa-chevron-right"></i>
+                        </div>
+                    </a>
+                    <a href="#projects" class="mobile-link">
+                        <div class="mobile-link-icon">
+                            <i class="fas fa-code"></i>
+                        </div>
+                        <span class="mobile-link-text">Projects</span>
+                        <div class="mobile-link-arrow">
+                            <i class="fas fa-chevron-right"></i>
+                        </div>
+                    </a>
+                    <a href="#skills" class="mobile-link">
+                        <div class="mobile-link-icon">
+                            <i class="fas fa-cogs"></i>
+                        </div>
+                        <span class="mobile-link-text">Skills</span>
+                        <div class="mobile-link-arrow">
+                            <i class="fas fa-chevron-right"></i>
+                        </div>
+                    </a>
+                    <a href="#education" class="mobile-link">
+                        <div class="mobile-link-icon">
+                            <i class="fas fa-graduation-cap"></i>
+                        </div>
+                        <span class="mobile-link-text">Education</span>
+                        <div class="mobile-link-arrow">
+                            <i class="fas fa-chevron-right"></i>
+                        </div>
+                    </a>
+                    <a href="#contact" class="mobile-link">
+                        <div class="mobile-link-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <span class="mobile-link-text">Contact</span>
+                        <div class="mobile-link-arrow">
+                            <i class="fas fa-chevron-right"></i>
+                        </div>
+                    </a>
+                </nav>
+
+                <div class="mobile-footer">
+                    <div class="mobile-socials">
+                        <a href="https://github.com/NoCap01" target="_blank" class="mobile-social github-social">
+                            <i class="fab fa-github"></i>
+                        </a>
+                        <a href="#" target="_blank" class="mobile-social linkedin-social">
+                            <i class="fab fa-linkedin"></i>
+                        </a>
+                        <a href="https://wa.me/918905651001?text=Hi%20Abhishek,%20I%20found%20your%20portfolio!" target="_blank" class="mobile-social whatsapp-social">
+                            <i class="fab fa-whatsapp"></i>
+                        </a>
+                        <a href="mailto:abhishekjangir2225@gmail.com" class="mobile-social email-social">
+                            <i class="fas fa-envelope"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-bg">
+            <div class="grid-overlay"></div>
+            <div class="floating-shapes">
+                <div class="shape shape-1"></div>
+                <div class="shape shape-2"></div>
+                <div class="shape shape-3"></div>
+                <div class="shape shape-4"></div>
+            </div>
+        </div>
+        <div class="hero-container">
+            <div class="hero-content">
+                <div class="hero-greeting">
+                    <span class="greeting-text">Hello, I'm</span>
+                </div>
+                <h1 class="hero-title">
+                    <span class="title-line">Abhishek</span>
+                    <span class="title-line gradient-text">Jangir</span>
+                </h1>
+                <div class="hero-subtitle">
+                    <span class="typing-text"></span>
+                    <span class="cursor-blink">|</span>
+                </div>
+                <p class="hero-description">
+                    Passionate Mobile App Developer specializing in Flutter, Android development, and AI/ML integration.
+                    I create innovative mobile solutions that deliver exceptional user experiences and solve real-world
+                    problems.
+                </p>
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <span class="stat-number" data-target="2">0</span>
+                        <span class="stat-label">Years of Learning</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number" data-target="10">0</span>
+                        <span class="stat-label">Projects Completed</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number" data-target="15">0</span>
+                        <span class="stat-label">Skills Learned</span>
+                    </div>
+                </div>
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn btn-primary">
+                        <span>View My Work</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                    <a href="#contact" class="btn btn-secondary">
+                        <span>Get In Touch</span>
+                        <i class="fas fa-envelope"></i>
+                    </a>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="profile-container">
+                    <div class="profile-card">
+                        <div class="profile-image">
+                            <img src="profile-image.jpg" alt="Abhishek Jangir - Mobile App Developer"
+                                class="profile-photo">
+                            <div class="profile-ring"></div>
+                        </div>
+                        <div class="profile-info">
+                            <h3>Abhishek Jangir</h3>
+                            <p>Mobile App Developer</p>
+                            <div class="profile-status">
+                                <div class="status-dot"></div>
+                                <span>Available for work</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="floating-elements">
+                        <div class="tech-badge" style="--delay: 0s">
+                            <i class="fab fa-android"></i>
+                            <span>Android</span>
+                        </div>
+                        <div class="tech-badge" style="--delay: 0.5s">
+                            <i class="fas fa-mobile-alt"></i>
+                            <span>Flutter</span>
+                        </div>
+                        <div class="tech-badge" style="--delay: 1s">
+                            <i class="fab fa-python"></i>
+                            <span>Python</span>
+                        </div>
+                        <div class="tech-badge" style="--delay: 1.5s">
+                            <i class="fas fa-brain"></i>
+                            <span>AI/ML</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="scroll-text">Scroll Down</div>
+            <div class="scroll-arrow">
+                <i class="fas fa-chevron-down"></i>
+            </div>
+        </div>
+    </section>
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-number">01</span>
+                <h2 class="section-title">About Me</h2>
+                <div class="section-line"></div>
+            </div>
+            <div class="about-content">
+                <div class="about-text">
+                    <div class="text-block">
+                        <h3>Who I Am</h3>
+                        <p>
+                            I'm a passionate Mobile App Developer with expertise in Flutter, Android development,
+                            and AI/ML integration. My journey in mobile development has been driven by curiosity
+                            and a desire to create meaningful mobile experiences that impact users' lives.
+                        </p>
+                    </div>
+                    <div class="text-block">
+                        <h3>What I Do</h3>
+                        <p>
+                            I specialize in building cross-platform mobile applications using Flutter and native Android
+                            apps.
+                            My focus is on creating intuitive, performant mobile solutions with modern UI/UX design
+                            and seamless backend integration.
+                        </p>
+                    </div>
+                    <div class="text-block">
+                        <h3>My Mission</h3>
+                        <p>
+                            To leverage cutting-edge technologies and innovative thinking to create
+                            solutions that make a positive impact on people's lives and businesses.
+                        </p>
+                    </div>
+                </div>
+                <div class="about-visual">
+                    <div class="code-window">
+                        <div class="window-header">
+                            <div class="window-controls">
+                                <span class="control close"></span>
+                                <span class="control minimize"></span>
+                                <span class="control maximize"></span>
+                            </div>
+                            <div class="window-title">about_me.js</div>
+                        </div>
+                        <div class="code-content">
+                            <div class="code-line">
+                                <span class="line-number">1</span>
+                                <span class="code-text">
+                                    <span class="keyword">const</span>
+                                    <span class="variable">developer</span> = {
+                                </span>
+                            </div>
+                            <div class="code-line">
+                                <span class="line-number">2</span>
+                                <span class="code-text">
+                                    &nbsp;&nbsp;<span class="property">name</span>:
+                                    <span class="string">"Abhishek Jangir"</span>,
+                                </span>
+                            </div>
+                            <div class="code-line">
+                                <span class="line-number">3</span>
+                                <span class="code-text">
+                                    &nbsp;&nbsp;<span class="property">role</span>:
+                                    <span class="string">"Mobile App Developer"</span>,
+                                </span>
+                            </div>
+                            <div class="code-line">
+                                <span class="line-number">4</span>
+                                <span class="code-text">
+                                    &nbsp;&nbsp;<span class="property">location</span>:
+                                    <span class="string">"Bengaluru, India"</span>,
+                                </span>
+                            </div>
+                            <div class="code-line">
+                                <span class="line-number">5</span>
+                                <span class="code-text">
+                                    &nbsp;&nbsp;<span class="property">email</span>:
+                                    <span class="string">"abhishekjangir2225@gmail.com"</span>,
+                                </span>
+                            </div>
+                            <div class="code-line">
+                                <span class="line-number">6</span>
+                                <span class="code-text">
+                                    &nbsp;&nbsp;<span class="property">phone</span>:
+                                    <span class="string">"+91 8905651001"</span>,
+                                </span>
+                            </div>
+                            <div class="code-line">
+                                <span class="line-number">7</span>
+                                <span class="code-text">
+                                    &nbsp;&nbsp;<span class="property">skills</span>: [
+                                    <span class="string">"Flutter"</span>,
+                                    <span class="string">"Android"</span>,
+                                    <span class="string">"Python"</span>]
+                                </span>
+                            </div>
+                            <div class="code-line">
+                                <span class="line-number">8</span>
+                                <span class="code-text">};</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="experience">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-number">02</span>
+                <h2 class="section-title">Experience Journey</h2>
+                <div class="section-line"></div>
+            </div>
+            
+            <div class="experience-container">
+                <div class="experience-timeline">
+                    <!-- Current Experience -->
+                    <div class="experience-card current">
+                        <div class="experience-header">
+                            <div class="experience-icon">
+                                <i class="fas fa-mobile-alt"></i>
+                            </div>
+                            <div class="experience-period">
+                                <span class="period-badge current-badge">Current</span>
+                                <span class="period-text">2023 - Present</span>
+                            </div>
+                        </div>
+                        
+                        <div class="experience-content">
+                            <div class="experience-title">
+                                <h3>Mobile App Developer</h3>
+                                <span class="company">Freelance</span>
+                            </div>
+                            
+                            <div class="experience-description">
+                                <p>Developing innovative cross-platform mobile applications using Flutter and native Android development. Specializing in AI/ML integration, Firebase backend services, and modern mobile architecture patterns with a strong focus on user experience and performance optimization.</p>
+                            </div>
+                            
+                            <div class="experience-achievements">
+                                <div class="achievement-item">
+                                    <i class="fas fa-check-circle"></i>
+                                    <span>Built 10+ mobile applications</span>
+                                </div>
+                                <div class="achievement-item">
+                                    <i class="fas fa-check-circle"></i>
+                                    <span>Learned 15+ technologies</span>
+                                </div>
+                                <div class="achievement-item">
+                                    <i class="fas fa-check-circle"></i>
+                                    <span>2+ years of continuous learning</span>
+                                </div>
+                            </div>
+                            
+                            <div class="experience-skills">
+                                <span class="skill-pill primary">Flutter</span>
+                                <span class="skill-pill primary">Android</span>
+                                <span class="skill-pill secondary">Python</span>
+                                <span class="skill-pill secondary">Firebase</span>
+                                <span class="skill-pill accent">AI/ML</span>
+                            </div>
+                        </div>
+                        
+                        <div class="experience-glow"></div>
+                    </div>
+                    
+                    <!-- Previous Experience -->
+                    <div class="experience-card">
+                        <div class="experience-header">
+                            <div class="experience-icon">
+                                <i class="fab fa-android"></i>
+                            </div>
+                            <div class="experience-period">
+                                <span class="period-badge">Previous</span>
+                                <span class="period-text">2022 - 2023</span>
+                            </div>
+                        </div>
+                        
+                        <div class="experience-content">
+                            <div class="experience-title">
+                                <h3>Android Developer</h3>
+                                <span class="company">Personal Projects</span>
+                            </div>
+                            
+                            <div class="experience-description">
+                                <p>Built several innovative Android applications including ChefMind AI and EcoTrack, focusing on AI integration and environmental sustainability solutions. Gained expertise in native Android development and modern app architecture.</p>
+                            </div>
+                            
+                            <div class="experience-achievements">
+                                <div class="achievement-item">
+                                    <i class="fas fa-check-circle"></i>
+                                    <span>Developed ChefMind AI app</span>
+                                </div>
+                                <div class="achievement-item">
+                                    <i class="fas fa-check-circle"></i>
+                                    <span>Created EcoTrack sustainability app</span>
+                                </div>
+                                <div class="achievement-item">
+                                    <i class="fas fa-check-circle"></i>
+                                    <span>200+ app downloads achieved</span>
+                                </div>
+                            </div>
+                            
+                            <div class="experience-skills">
+                                <span class="skill-pill primary">Android Studio</span>
+                                <span class="skill-pill primary">Java</span>
+                                <span class="skill-pill secondary">Firebase</span>
+                                <span class="skill-pill accent">AI/ML</span>
+                            </div>
+                        </div>
+                        
+                        <div class="experience-glow"></div>
+                    </div>
+                </div>
+                
+                <!-- Experience Stats -->
+                <div class="experience-stats">
+                    <div class="stat-card">
+                        <div class="stat-icon">
+                            <i class="fas fa-calendar-alt"></i>
+                        </div>
+                        <div class="stat-content">
+                            <span class="stat-number">2+</span>
+                            <span class="stat-label">Years of Learning</span>
+                        </div>
+                    </div>
+                    
+                    <div class="stat-card">
+                        <div class="stat-icon">
+                            <i class="fas fa-code"></i>
+                        </div>
+                        <div class="stat-content">
+                            <span class="stat-number">10+</span>
+                            <span class="stat-label">Projects Completed</span>
+                        </div>
+                    </div>
+                    
+                    <div class="stat-card">
+                        <div class="stat-icon">
+                            <i class="fas fa-download"></i>
+                        </div>
+                        <div class="stat-content">
+                            <span class="stat-number">200+</span>
+                            <span class="stat-label">App Downloads</span>
+                        </div>
+                    </div>
+                    
+                    <div class="stat-card">
+                        <div class="stat-icon">
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <div class="stat-content">
+                            <span class="stat-number">4.8</span>
+                            <span class="stat-label">Average Rating</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-number">03</span>
+                <h2 class="section-title">Featured Projects</h2>
+                <div class="section-line"></div>
+            </div>
+            <div class="projects-grid">
+                <!-- ChefMind AI Project -->
+                <div class="project-card">
+                    <div class="project-image">
+                        <div class="project-overlay">
+                            <div class="project-links">
+                                <a href="https://appetize.io/app/b_ev6myr3zqe373gayful32ou5qe" target="_blank"
+                                    class="project-link" title="Live Demo">
+                                    <i class="fas fa-external-link-alt"></i>
+                                </a>
+                                <a href="https://github.com/NoCap01/ChefMind-AI" target="_blank" class="project-link"
+                                    title="GitHub Repository">
+                                    <i class="fab fa-github"></i>
+                                </a>
+                                <a href="https://github.com/NoCap01/ChefMind-AI/releases/download/v1.0.0/app-release.apk"
+                                    target="_blank" class="project-link" title="Download APK">
+                                    <i class="fas fa-download"></i>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="project-icon">
+                            <i class="fas fa-utensils"></i>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <div class="project-category">Mobile App • AI/ML</div>
+                        <h3>ChefMind AI</h3>
+                        <p>
+                            An intelligent cooking assistant app that provides personalized recipe
+                            recommendations and cooking guidance using advanced AI technology.
+                            Features include ingredient recognition, meal planning, and nutritional analysis.
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Android</span>
+                            <span class="tech-tag">AI/ML</span>
+                            <span class="tech-tag">Dart</span>
+                            <span class="tech-tag">Flutter</span>
+                        </div>
+                        <div class="project-stats">
+                            <div class="stat">
+                                <i class="fas fa-download"></i>
+                                <span>50+ Downloads</span>
+                            </div>
+                            <div class="stat">
+                                <i class="fas fa-star"></i>
+                                <span>4.8 Rating</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- EcoTrack Project -->
+                <div class="project-card">
+                    <div class="project-image">
+                        <div class="project-overlay">
+                            <div class="project-links">
+                                <a href="https://appetize.io/app/b_4p4ixtqadca4dtnifo7tu43dse" target="_blank"
+                                    class="project-link" title="Live Demo">
+                                    <i class="fas fa-external-link-alt"></i>
+                                </a>
+                                <a href="https://github.com/NoCap01/EcoTrack" target="_blank" class="project-link"
+                                    title="GitHub Repository">
+                                    <i class="fab fa-github"></i>
+                                </a>
+                                <a href="https://github.com/NoCap01/EcoTrack/releases/download/v1.0.0/app-release.apk"
+                                    target="_blank" class="project-link" title="Download APK">
+                                    <i class="fas fa-download"></i>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="project-icon">
+                            <i class="fas fa-leaf"></i>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <div class="project-category">Mobile App • Sustainability</div>
+                        <h3>EcoTrack</h3>
+                        <p>
+                            Environmental tracking application that helps users monitor their carbon
+                            footprint and adopt sustainable practices. Features real-time tracking,
+                            eco-challenges, and community engagement.
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Android</span>
+                            <span class="tech-tag">Flutter</span>
+                            <span class="tech-tag">Firebase</span>
+                            <span class="tech-tag">Maps API</span>
+                        </div>
+                        <div class="project-stats">
+                            <div class="stat">
+                                <i class="fas fa-users"></i>
+                                <span>100+ Users</span>
+                            </div>
+                            <div class="stat">
+                                <i class="fas fa-leaf"></i>
+                                <span>Green Impact</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Portfolio Project -->
+                <div class="project-card">
+                    <div class="project-image">
+                        <div class="project-overlay">
+                            <div class="project-links">
+                                <a href="https://github.com/NoCap01" target="_blank" class="project-link">
+                                    <i class="fab fa-github"></i>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="project-icon">
+                            <i class="fas fa-code"></i>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <div class="project-category">Web Development • Portfolio</div>
+                        <h3>Personal Portfolio</h3>
+                        <p>
+                            A modern, responsive portfolio website built with cutting-edge web
+                            technologies. Features advanced animations, interactive elements,
+                            and optimized performance.
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-tag">HTML5</span>
+                            <span class="tech-tag">CSS3</span>
+                            <span class="tech-tag">JavaScript</span>
+                            <span class="tech-tag">GSAP</span>
+                        </div>
+                        <div class="project-stats">
+                            <div class="stat">
+                                <i class="fas fa-eye"></i>
+                                <span>Live Demo</span>
+                            </div>
+                            <div class="stat">
+                                <i class="fas fa-mobile-alt"></i>
+                                <span>Responsive</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section> <!--
+ Skills Section -->
+    <section id="skills" class="skills">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-number">04</span>
+                <h2 class="section-title">Skills & Technologies</h2>
+                <div class="section-line"></div>
+            </div>
+            <div class="skills-content">
+                <div class="skills-categories">
+                    <div class="skill-category active" data-category="mobile">
+                        <i class="fas fa-mobile-alt"></i>
+                        <span>Mobile Development</span>
+                    </div>
+                    <div class="skill-category" data-category="web">
+                        <i class="fas fa-code"></i>
+                        <span>Programming Languages</span>
+                    </div>
+                    <div class="skill-category" data-category="backend">
+                        <i class="fas fa-server"></i>
+                        <span>Backend & Services</span>
+                    </div>
+                    <div class="skill-category" data-category="tools">
+                        <i class="fas fa-tools"></i>
+                        <span>Tools & Design</span>
+                    </div>
+                </div>
+
+                <div class="skills-grid">
+                    <!-- Mobile Development Skills -->
+                    <div class="skills-group active" data-group="mobile">
+                        <div class="skill-item">
+                            <div class="skill-icon">
+                                <i class="fas fa-mobile-alt"></i>
+                            </div>
+                            <div class="skill-info">
+                                <h4>Flutter & Dart</h4>
+                                <p>Cross-platform mobile app development</p>
+                                <div class="skill-level">
+                                    <div class="skill-bar">
+                                        <div class="skill-progress" data-level="92"></div>
+                                    </div>
+                                    <span class="skill-percentage">92%</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-icon">
+                                <i class="fab fa-android"></i>
+                            </div>
+                            <div class="skill-info">
+                                <h4>Android Development</h4>
+                                <p>Native Android apps with modern architecture</p>
+                                <div class="skill-level">
+                                    <div class="skill-bar">
+                                        <div class="skill-progress" data-level="88"></div>
+                                    </div>
+                                    <span class="skill-percentage">88%</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-icon">
+                                <i class="fab fa-java"></i>
+                            </div>
+                            <div class="skill-info">
+                                <h4>Java</h4>
+                                <p>Object-oriented programming and Android</p>
+                                <div class="skill-level">
+                                    <div class="skill-bar">
+                                        <div class="skill-progress" data-level="85"></div>
+                                    </div>
+                                    <span class="skill-percentage">85%</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Programming Languages -->
+                    <div class="skills-group" data-group="web">
+                        <div class="skill-item">
+                            <div class="skill-icon">
+                                <i class="fab fa-python"></i>
+                            </div>
+                            <div class="skill-info">
+                                <h4>Python</h4>
+                                <p>Backend development and AI/ML integration</p>
+                                <div class="skill-level">
+                                    <div class="skill-bar">
+                                        <div class="skill-progress" data-level="88"></div>
+                                    </div>
+                                    <span class="skill-percentage">88%</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-icon">
+                                <i class="fas fa-database"></i>
+                            </div>
+                            <div class="skill-info">
+                                <h4>SQL</h4>
+                                <p>Database design and management</p>
+                                <div class="skill-level">
+                                    <div class="skill-bar">
+                                        <div class="skill-progress" data-level="82"></div>
+                                    </div>
+                                    <span class="skill-percentage">82%</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-icon">
+                                <i class="fas fa-brain"></i>
+                            </div>
+                            <div class="skill-info">
+                                <h4>AI/ML Integration</h4>
+                                <p>Machine learning models in mobile apps</p>
+                                <div class="skill-level">
+                                    <div class="skill-bar">
+                                        <div class="skill-progress" data-level="78"></div>
+                                    </div>
+                                    <span class="skill-percentage">78%</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Backend & Services -->
+                    <div class="skills-group" data-group="backend">
+                        <div class="skill-item">
+                            <div class="skill-icon">
+                                <i class="fas fa-fire"></i>
+                            </div>
+                            <div class="skill-info">
+                                <h4>Firebase</h4>
+                                <p>Auth, Firestore, Storage & Cloud Functions</p>
+                                <div class="skill-level">
+                                    <div class="skill-bar">
+                                        <div class="skill-progress" data-level="90"></div>
+                                    </div>
+                                    <span class="skill-percentage">90%</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-icon">
+                                <i class="fas fa-cogs"></i>
+                            </div>
+                            <div class="skill-info">
+                                <h4>State Management</h4>
+                                <p>Provider, Riverpod, BLoC patterns</p>
+                                <div class="skill-level">
+                                    <div class="skill-bar">
+                                        <div class="skill-progress" data-level="85"></div>
+                                    </div>
+                                    <span class="skill-percentage">85%</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-icon">
+                                <i class="fas fa-plug"></i>
+                            </div>
+                            <div class="skill-info">
+                                <h4>API Integration</h4>
+                                <p>REST APIs and backend services</p>
+                                <div class="skill-level">
+                                    <div class="skill-bar">
+                                        <div class="skill-progress" data-level="88"></div>
+                                    </div>
+                                    <span class="skill-percentage">88%</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Tools & Design -->
+                    <div class="skills-group" data-group="tools">
+                        <div class="skill-item">
+                            <div class="skill-icon">
+                                <i class="fas fa-palette"></i>
+                            </div>
+                            <div class="skill-info">
+                                <h4>UI/UX Design</h4>
+                                <p>Material Design & modern UI patterns</p>
+                                <div class="skill-level">
+                                    <div class="skill-bar">
+                                        <div class="skill-progress" data-level="85"></div>
+                                    </div>
+                                    <span class="skill-percentage">85%</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-icon">
+                                <i class="fab fa-git-alt"></i>
+                            </div>
+                            <div class="skill-info">
+                                <h4>Git & Version Control</h4>
+                                <p>Code versioning and collaboration</p>
+                                <div class="skill-level">
+                                    <div class="skill-bar">
+                                        <div class="skill-progress" data-level="88"></div>
+                                    </div>
+                                    <span class="skill-percentage">88%</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-icon">
+                                <i class="fas fa-rocket"></i>
+                            </div>
+                            <div class="skill-info">
+                                <h4>App Deployment</h4>
+                                <p>Play Store publishing & APK distribution</p>
+                                <div class="skill-level">
+                                    <div class="skill-bar">
+                                        <div class="skill-progress" data-level="82"></div>
+                                    </div>
+                                    <span class="skill-percentage">82%</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="education">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-number">05</span>
+                <h2 class="section-title">Education & Certifications</h2>
+                <div class="section-line"></div>
+            </div>
+            <div class="education-content">
+                <div class="education-grid">
+                    <div class="education-item">
+                        <div class="education-icon">
+                            <i class="fas fa-graduation-cap"></i>
+                        </div>
+                        <div class="education-info">
+                            <h3>Master of Computer Applications (MCA)</h3>
+                            <h4>Computer Application (72.00%)</h4>
+                            <p class="education-institution">Presidency College, Bangalore</p>
+                            <p class="education-year">2023 – 2025</p>
+                            <p class="education-description">
+                                Advanced study in computer applications, mobile app development,
+                                and software engineering with focus on modern technologies.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="education-item">
+                        <div class="education-icon">
+                            <i class="fas fa-certificate"></i>
+                        </div>
+                        <div class="education-info">
+                            <h3>Oracle Cloud Infrastructure 2025</h3>
+                            <h4>Certified Data Science Professional</h4>
+                            <p class="education-institution">Oracle</p>
+                            <p class="education-year">2025</p>
+                            <p class="education-description">
+                                Certified in Oracle Cloud Infrastructure and Data Science technologies,
+                                demonstrating expertise in cloud-based data solutions.
+                            </p>
+                            <a href="https://catalog-education.oracle.com/pls/certview/sharebadge?id=FDBCC283907D3D4EB421B720268E91538E593F240CD49B0864C5A9C8A9CFBE45"
+                                target="_blank" class="certification-link">
+                                <i class="fas fa-external-link-alt"></i>
+                                View Certificate
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="education-item">
+                        <div class="education-icon">
+                            <i class="fas fa-user-graduate"></i>
+                        </div>
+                        <div class="education-info">
+                            <h3>Bachelor of Computer Applications (BCA)</h3>
+                            <h4>Computer Application (70.66%)</h4>
+                            <p class="education-institution">Shekhawati Group Of Institutions, Sikar (Rajasthan)</p>
+                            <p class="education-year">2021 – 2023</p>
+                            <p class="education-description">
+                                Foundation in computer applications, programming fundamentals,
+                                and software development methodologies.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="education-item">
+                        <div class="education-icon">
+                            <i class="fas fa-school"></i>
+                        </div>
+                        <div class="education-info">
+                            <h3>Senior Secondary (XII)</h3>
+                            <h4>RBSE (66.20%)</h4>
+                            <p class="education-institution">Unique Public School, Sikar (Rajasthan)</p>
+                            <p class="education-year">2019</p>
+                            <p class="education-description">
+                                Completed higher secondary education with focus on science and mathematics.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="education-item">
+                        <div class="education-icon">
+                            <i class="fas fa-book"></i>
+                        </div>
+                        <div class="education-info">
+                            <h3>Secondary (X)</h3>
+                            <h4>RBSE (80.00%)</h4>
+                            <p class="education-institution">Unique Public School, Sikar (Rajasthan)</p>
+                            <p class="education-year">2017</p>
+                            <p class="education-description">
+                                Completed secondary education with excellent academic performance.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-number">06</span>
+                <h2 class="section-title">Get In Touch</h2>
+                <div class="section-line"></div>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-text">
+                        <h3>Let's Work Together</h3>
+                        <p>
+                            I'm always interested in new opportunities and exciting projects.
+                            Whether you have a project in mind or just want to chat about technology,
+                            feel free to reach out!
+                        </p>
+                    </div>
+
+                    <div class="contact-items">
+                        <div class="contact-item" data-aos="fade-up" data-aos-delay="100">
+                            <div class="contact-icon email-icon">
+                                <i class="fas fa-envelope"></i>
+                                <div class="icon-glow"></div>
+                            </div>
+                            <div class="contact-details">
+                                <h4>Email</h4>
+                                <a href="mailto:abhishekjangir2225@gmail.com">abhishekjangir2225@gmail.com</a>
+                            </div>
+                        </div>
+
+                        <div class="contact-item" data-aos="fade-up" data-aos-delay="200">
+                            <div class="contact-icon phone-icon">
+                                <i class="fas fa-phone"></i>
+                                <div class="icon-glow"></div>
+                            </div>
+                            <div class="contact-details">
+                                <h4>Phone</h4>
+                                <a href="tel:+918905651001">+91 8905651001</a>
+                            </div>
+                        </div>
+
+                        <div class="contact-item whatsapp-item" data-aos="fade-up" data-aos-delay="300">
+                            <div class="contact-icon whatsapp-icon">
+                                <i class="fab fa-whatsapp"></i>
+                                <div class="icon-glow"></div>
+                            </div>
+                            <div class="contact-details">
+                                <h4>WhatsApp</h4>
+                                <a href="https://wa.me/918905651001?text=Hi%20Abhishek,%20I%20found%20your%20portfolio%20and%20would%20like%20to%20connect!" target="_blank">
+                                    Chat on WhatsApp
+                                </a>
+                            </div>
+                        </div>
+
+                        <div class="contact-item" data-aos="fade-up" data-aos-delay="400">
+                            <div class="contact-icon linkedin-icon">
+                                <i class="fab fa-linkedin"></i>
+                                <div class="icon-glow"></div>
+                            </div>
+                            <div class="contact-details">
+                                <h4>LinkedIn</h4>
+                                <a href="#" target="_blank" class="linkedin-placeholder">
+                                    Connect on LinkedIn
+                                </a>
+                            </div>
+                        </div>
+
+                        <div class="contact-item" data-aos="fade-up" data-aos-delay="500">
+                            <div class="contact-icon github-icon">
+                                <i class="fab fa-github"></i>
+                                <div class="icon-glow"></div>
+                            </div>
+                            <div class="contact-details">
+                                <h4>GitHub</h4>
+                                <a href="https://github.com/NoCap01" target="_blank">github.com/NoCap01</a>
+                            </div>
+                        </div>
+
+                        <div class="contact-item" data-aos="fade-up" data-aos-delay="600">
+                            <div class="contact-icon location-icon">
+                                <i class="fas fa-map-marker-alt"></i>
+                                <div class="icon-glow"></div>
+                            </div>
+                            <div class="contact-details">
+                                <h4>Location</h4>
+                                <span>Bengaluru, India</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-form">
+                    <form class="form" id="contactForm" action="https://api.web3forms.com/submit" method="POST">
+                        <!-- Web3Forms Access Key - Replace with your actual key -->
+                        <input type="hidden" name="access_key" value="b7086d03-a4fd-45ac-b9cb-e370b4de7ba7">
+                        
+                        <!-- Optional: Redirect after successful submission -->
+                        <input type="hidden" name="redirect" value="false">
+                        
+                        <!-- Optional: Custom subject line -->
+                        <input type="hidden" name="from_name" value="Portfolio Contact Form">
+                        
+                        <!-- Honeypot for spam protection -->
+                        <input type="checkbox" name="botcheck" class="hidden" style="display: none;">
+
+                        <div class="form-group">
+                            <input type="text" id="name" name="name" required placeholder=" ">
+                            <label for="name">Name</label>
+                            <span class="form-line"></span>
+                        </div>
+
+                        <div class="form-group">
+                            <input type="email" id="email" name="email" required placeholder=" ">
+                            <label for="email">Email</label>
+                            <span class="form-line"></span>
+                        </div>
+
+                        <div class="form-group">
+                            <input type="text" id="subject" name="subject" required placeholder=" ">
+                            <label for="subject">Subject</label>
+                            <span class="form-line"></span>
+                        </div>
+
+                        <div class="form-group">
+                            <textarea id="message" name="message" rows="5" required placeholder=" "></textarea>
+                            <label for="message">Message</label>
+                            <span class="form-line"></span>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary" id="submitBtn">
+                            <span class="btn-text">Send Message</span>
+                            <i class="fas fa-paper-plane btn-icon"></i>
+                            <div class="btn-loader">
+                                <i class="fas fa-spinner fa-spin"></i>
+                            </div>
+                        </button>
+                        
+                        <div class="form-divider">
+                            <span>or</span>
+                        </div>
+                        
+                        <a href="https://wa.me/918905651001?text=Hi%20Abhishek!%20I%20found%20your%20portfolio%20and%20would%20like%20to%20connect%20with%20you." 
+                           target="_blank" class="whatsapp-contact-btn">
+                            <div class="whatsapp-btn-icon">
+                                <i class="fab fa-whatsapp"></i>
+                            </div>
+                            <div class="whatsapp-btn-content">
+                                <span class="whatsapp-btn-text">Chat on WhatsApp</span>
+                                <span class="whatsapp-btn-subtext">Quick response guaranteed</span>
+                            </div>
+                            <div class="whatsapp-btn-arrow">
+                                <i class="fas fa-arrow-right"></i>
+                            </div>
+                        </a>
+                    </form>
+
+                    <!-- Status Messages -->
+                    <div class="form-status" id="formStatus" style="display: none;">
+                        <div class="status-message"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-text">
+                    <p>&copy; 2025 Abhishek Jangir. All rights reserved.</p>
+                    <p>Designed & Developed with <i class="fas fa-heart"></i> by Abhishek Jangir</p>
+                </div>
+                <div class="social-links">
+                    <a href="https://github.com/NoCap01" target="_blank" class="social-link">
+                        <i class="fab fa-github"></i>
+                    </a>
+                    <a href="mailto:abhishekjangir2225@gmail.com" class="social-link">
+                        <i class="fas fa-envelope"></i>
+                    </a>
+                    <a href="tel:+918905651001" class="social-link">
+                        <i class="fas fa-phone"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp Button -->
+    <div class="floating-whatsapp" id="floatingWhatsApp">
+        <div class="whatsapp-btn">
+            <i class="fab fa-whatsapp"></i>
+            <div class="whatsapp-pulse"></div>
+        </div>
+        <div class="whatsapp-tooltip">
+            <span>Chat with me on WhatsApp!</span>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,21 @@
+{
+    "name": "Abhishek Jangir - Mobile App Developer",
+    "short_name": "Abhishek Jangir",
+    "description": "Mobile App Developer specializing in Flutter, Android development, and AI/ML integration",
+    "icons": [
+        {
+            "src": "favicon.svg",
+            "sizes": "32x32",
+            "type": "image/svg+xml"
+        },
+        {
+            "src": "apple-touch-icon.svg",
+            "sizes": "180x180",
+            "type": "image/svg+xml"
+        }
+    ],
+    "theme_color": "#667eea",
+    "background_color": "#0a0a0a",
+    "display": "standalone",
+    "start_url": "/"
+}
